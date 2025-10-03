@@ -1,0 +1,9 @@
+Frontend:
+cd frontend
+//>> npm install
+>> npm run dev
+
+En otra terminal:
+
+cd backend
+php artisan serve
